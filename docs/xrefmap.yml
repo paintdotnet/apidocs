@@ -17870,6 +17870,18 @@ references:
   commentId: Overload:PaintDotNet.Direct2D1.DynamicImage.InputAccessor.Index
   fullName: PaintDotNet.Direct2D1.DynamicImage.InputAccessor.Index
   nameWithType: DynamicImage.InputAccessor.Index
+- uid: PaintDotNet.Direct2D1.DynamicImage.InputAccessor.IsSet
+  name: IsSet
+  href: api/PaintDotNet.Direct2D1.DynamicImage.InputAccessor.IsSet.html#PaintDotNet_Direct2D1_DynamicImage_InputAccessor_IsSet
+  commentId: P:PaintDotNet.Direct2D1.DynamicImage.InputAccessor.IsSet
+  fullName: PaintDotNet.Direct2D1.DynamicImage.InputAccessor.IsSet
+  nameWithType: DynamicImage.InputAccessor.IsSet
+- uid: PaintDotNet.Direct2D1.DynamicImage.InputAccessor.IsSet*
+  name: IsSet
+  href: api/PaintDotNet.Direct2D1.DynamicImage.InputAccessor.IsSet.html
+  commentId: Overload:PaintDotNet.Direct2D1.DynamicImage.InputAccessor.IsSet
+  fullName: PaintDotNet.Direct2D1.DynamicImage.InputAccessor.IsSet
+  nameWithType: DynamicImage.InputAccessor.IsSet
 - uid: PaintDotNet.Direct2D1.DynamicImage.InputAccessor.Name
   name: Name
   href: api/PaintDotNet.Direct2D1.DynamicImage.InputAccessor.Name.html#PaintDotNet_Direct2D1_DynamicImage_InputAccessor_Name
@@ -122087,6 +122099,30 @@ references:
   commentId: T:PaintDotNet.Imaging.ImagingFactoryExtensions
   fullName: PaintDotNet.Imaging.ImagingFactoryExtensions
   nameWithType: ImagingFactoryExtensions
+- uid: PaintDotNet.Imaging.ImagingFactoryExtensions.ConvertColors*
+  name: ConvertColors
+  href: api/PaintDotNet.Imaging.ImagingFactoryExtensions.ConvertColors.html
+  commentId: Overload:PaintDotNet.Imaging.ImagingFactoryExtensions.ConvertColors
+  fullName: PaintDotNet.Imaging.ImagingFactoryExtensions.ConvertColors
+  nameWithType: ImagingFactoryExtensions.ConvertColors
+- uid: PaintDotNet.Imaging.ImagingFactoryExtensions.ConvertColors``1(PaintDotNet.Imaging.IImagingFactory,System.Collections.Generic.IReadOnlyList{``0},PaintDotNet.Imaging.IColorContext,PaintDotNet.Imaging.IColorContext)
+  name: ConvertColors<TPixel>(IImagingFactory, IReadOnlyList<TPixel>, IColorContext?, IColorContext?)
+  href: api/PaintDotNet.Imaging.ImagingFactoryExtensions.ConvertColors.html#PaintDotNet_Imaging_ImagingFactoryExtensions_ConvertColors__1_PaintDotNet_Imaging_IImagingFactory_System_Collections_Generic_IReadOnlyList___0__PaintDotNet_Imaging_IColorContext_PaintDotNet_Imaging_IColorContext_
+  commentId: M:PaintDotNet.Imaging.ImagingFactoryExtensions.ConvertColors``1(PaintDotNet.Imaging.IImagingFactory,System.Collections.Generic.IReadOnlyList{``0},PaintDotNet.Imaging.IColorContext,PaintDotNet.Imaging.IColorContext)
+  name.vb: ConvertColors(Of TPixel)(IImagingFactory, IReadOnlyList(Of TPixel), IColorContext, IColorContext)
+  fullName: PaintDotNet.Imaging.ImagingFactoryExtensions.ConvertColors<TPixel>(PaintDotNet.Imaging.IImagingFactory, System.Collections.Generic.IReadOnlyList<TPixel>, PaintDotNet.Imaging.IColorContext?, PaintDotNet.Imaging.IColorContext?)
+  fullName.vb: PaintDotNet.Imaging.ImagingFactoryExtensions.ConvertColors(Of TPixel)(PaintDotNet.Imaging.IImagingFactory, System.Collections.Generic.IReadOnlyList(Of TPixel), PaintDotNet.Imaging.IColorContext, PaintDotNet.Imaging.IColorContext)
+  nameWithType: ImagingFactoryExtensions.ConvertColors<TPixel>(IImagingFactory, IReadOnlyList<TPixel>, IColorContext?, IColorContext?)
+  nameWithType.vb: ImagingFactoryExtensions.ConvertColors(Of TPixel)(IImagingFactory, IReadOnlyList(Of TPixel), IColorContext, IColorContext)
+- uid: PaintDotNet.Imaging.ImagingFactoryExtensions.ConvertColors``1(PaintDotNet.Imaging.IImagingFactory,System.ReadOnlySpan{``0},PaintDotNet.Imaging.IColorContext,System.Span{``0},PaintDotNet.Imaging.IColorContext)
+  name: ConvertColors<TPixel>(IImagingFactory, ReadOnlySpan<TPixel>, IColorContext?, Span<TPixel>, IColorContext?)
+  href: api/PaintDotNet.Imaging.ImagingFactoryExtensions.ConvertColors.html#PaintDotNet_Imaging_ImagingFactoryExtensions_ConvertColors__1_PaintDotNet_Imaging_IImagingFactory_System_ReadOnlySpan___0__PaintDotNet_Imaging_IColorContext_System_Span___0__PaintDotNet_Imaging_IColorContext_
+  commentId: M:PaintDotNet.Imaging.ImagingFactoryExtensions.ConvertColors``1(PaintDotNet.Imaging.IImagingFactory,System.ReadOnlySpan{``0},PaintDotNet.Imaging.IColorContext,System.Span{``0},PaintDotNet.Imaging.IColorContext)
+  name.vb: ConvertColors(Of TPixel)(IImagingFactory, ReadOnlySpan(Of TPixel), IColorContext, Span(Of TPixel), IColorContext)
+  fullName: PaintDotNet.Imaging.ImagingFactoryExtensions.ConvertColors<TPixel>(PaintDotNet.Imaging.IImagingFactory, System.ReadOnlySpan<TPixel>, PaintDotNet.Imaging.IColorContext?, System.Span<TPixel>, PaintDotNet.Imaging.IColorContext?)
+  fullName.vb: PaintDotNet.Imaging.ImagingFactoryExtensions.ConvertColors(Of TPixel)(PaintDotNet.Imaging.IImagingFactory, System.ReadOnlySpan(Of TPixel), PaintDotNet.Imaging.IColorContext, System.Span(Of TPixel), PaintDotNet.Imaging.IColorContext)
+  nameWithType: ImagingFactoryExtensions.ConvertColors<TPixel>(IImagingFactory, ReadOnlySpan<TPixel>, IColorContext?, Span<TPixel>, IColorContext?)
+  nameWithType.vb: ImagingFactoryExtensions.ConvertColors(Of TPixel)(IImagingFactory, ReadOnlySpan(Of TPixel), IColorContext, Span(Of TPixel), IColorContext)
 - uid: PaintDotNet.Imaging.ImagingFactoryExtensions.CreateBitmap(PaintDotNet.Imaging.IImagingFactory,PaintDotNet.Rendering.SizeInt32,PaintDotNet.Imaging.PixelFormat@)
   name: CreateBitmap(IImagingFactory, SizeInt32, in PixelFormat)
   href: api/PaintDotNet.Imaging.ImagingFactoryExtensions.CreateBitmap.html#PaintDotNet_Imaging_ImagingFactoryExtensions_CreateBitmap_PaintDotNet_Imaging_IImagingFactory_PaintDotNet_Rendering_SizeInt32_PaintDotNet_Imaging_PixelFormat__
